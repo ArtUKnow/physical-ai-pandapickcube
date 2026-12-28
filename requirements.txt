@@ -1,0 +1,10 @@
+# Linux, Python 3.13, GPU. Colab already supplied PyTorch with CUDA 13.
+torch==2.14.1
+jax[cuda13]==0.11.1
+jaxlib==0.11.1
+numpy==2.4.6
+playground[learning]==0.1.0
+mujoco==3.5.0
+mujoco-mjx==3.5.0
+rsl-rl-lib==6.1.0
+tensorboard==2.22.0

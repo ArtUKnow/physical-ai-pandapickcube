@@ -1,0 +1,5 @@
+Параметр,Файл или способ доступа,Имя ключа или флага,Значение по умолчанию
+num_envs,train.py → device_utils.default_num_envs,--num_envs,4096 (CUDA) или 64 (CPU/MPS)
+learning_rate,config.py → build_runner_cfg → manipulation_params.rsl_rl_config,"cfg_dict[""algorithm""][""learning_rate""]",0.001
+max_iters,train.py → parse_args,--max_iters,1001
+gripper_box,pick.py → registry.get_default_config перед registry.load,env_cfg.reward_config.scales.gripper_box,4.0

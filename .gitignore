@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pt
+*.log
+logs/
+ap-physicalai-1/
+*.zip
+!data/evidence.zip
+reproduced/

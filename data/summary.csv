@@ -1,0 +1,6 @@
+trial,mean_reward,sr_k,grasps,mean_error_cm,seconds,delta_reward,delta_sr_pp
+baseline_dt25,685.63,0,0,36.797,2324,0.0,0
+max_iters_500,676.82,0,0,36.791,1173,-8.81,0
+box_target_strong,936.99,0,0,36.796,2400,251.36,0
+qpos_strong,4531.02,0,0,36.796,2043,3845.39,0
+floor_2p5,1013.86,0,0,36.798,2332,328.23,0
