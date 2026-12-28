@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /content/ap-physicalai-1
+plugins: langsmith-0.17.0, anyio-4.16.0, platformdirs-4.15.1, typeguard-4.7.0
+collecting ... collected 8 items
+
+tests/test_env.py::test_env_loads PASSED                                 [ 12%]
+tests/test_env.py::test_observation_size PASSED                          [ 25%]
+tests/test_env.py::test_action_size PASSED                               [ 37%]
+tests/test_env.py::test_reset PASSED                                     [ 50%]
+tests/test_env.py::test_step PASSED                                      [ 62%]
+tests/test_train.py::test_rsl_rl_config_loads PASSED                     [ 75%]
+tests/test_train.py::test_wrapper_creates PASSED                         [ 87%]
+tests/test_train.py::test_short_training PASSED                          [100%]
+
+=============================== warnings summary ===============================
+tests/test_env.py::test_step
+tests/test_train.py::test_short_training
+  /usr/local/lib/python3.13/dist-packages/jax/_src/core.py:684: RuntimeWarning: overflow encountered in cast
+    c_arg = dtypes.canonicalize_value(arg)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================== 8 passed, 2 warnings in 105.41s (0:01:45) ===================
